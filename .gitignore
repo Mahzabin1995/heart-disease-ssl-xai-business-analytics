@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+wheelhouse/
+data/*.csv
+data/*.zip
+runs/
+*.pt
+*.pth
+*.pkl
+*.joblib
+.env
+.env.*
+!.env.example
+*.pem
+*.key

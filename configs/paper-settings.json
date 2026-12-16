@@ -1,0 +1,7 @@
+{
+  "source": "Manuscript Tables 4 and 5, companion interpretation notes in README",
+  "seed_assumption": 42,
+  "split_assumption": [0.70,0.15,0.15],
+  "pretraining": {"epochs":180,"batch_size":128,"optimizer":"AdamW","learning_rate":0.003,"weight_decay":0.0001,"temperature":0.2,"T_0":20,"T_mult":2,"eta_min":0.000001,"gaussian_noise":0.15,"scale":0.15,"feature_dropout":0.10},
+  "fine_tuning": {"epochs":250,"batch_size":64,"optimizer":"AdamW","initial_lr":0.001,"max_lr":0.003,"pct_start":0.3,"weight_decay":0.0001,"focal_alpha":0.25,"focal_gamma":2.0,"clip_norm":1,"patience":40}
+}

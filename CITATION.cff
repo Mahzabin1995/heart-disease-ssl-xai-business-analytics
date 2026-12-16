@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the underlying preprint and dataset. This repository is an independent AI-assisted companion implementation."
+title: "Heart Disease Risk Prediction: Offline SSL Research Companion"
+type: software
+authors:
+  - name: "AI-assisted research companion preparation"
+version: 0.1.0
+preferred-citation:
+  type: generic
+  title: "Heart Disease Risk Prediction Using Machine Learning and Explainable AI: A Data-Driven Approach for Early Diagnosis and Prevention"
+  authors:
+    - family-names: "Rahman"
+      given-names: "Mahzabin Binte"
+    - given-names: "Mohammad"
+      family-names: "Yasin"
+    - given-names: "Md. Faishal Ahmed"
+      family-names: "Rudro"
+    - given-names: "Afiah"
+      family-names: "Rahman"
+    - given-names: "Zannatul Ferduse"
+      family-names: "Khushbu"
+  year: 2025
+  doi: "10.5281/zenodo.17632137"
